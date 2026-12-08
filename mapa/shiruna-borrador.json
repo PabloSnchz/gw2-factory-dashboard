@@ -2,9 +2,9 @@
   "parte": "shiruna",
   "autora": "Shiruvana",
   "borrador": true,
-  "version": "0.2.1",
+  "version": "0.2.0",
   "actualizado": "2026-12-07",
-  "fuente": "Plano de la zona de Shiruna y respaldo (MAP-3). Acá están las posiciones, los tipos y los flujos. Lo que dice cada caja lo escribe ella en su memoria (ai-memory/mapa.json de su repo); si su archivo falta o no se puede leer, el panel muestra este borrador mío. 0.2.1: Mouse Without Borders curva para arriba (DESKTOP-PABLO bajó para dejarle lugar a la Shiruvana local).",
+  "fuente": "Plano de la zona de Shiruna y respaldo (MAP-3). Acá están las posiciones, los tipos y los flujos. Lo que dice cada caja lo escribe ella en su memoria (ai-memory/mapa.json de su repo); si su archivo falta o no se puede leer, el panel muestra este borrador mío. Ajuste 2026-12-07: Mouse Without Borders curva para arriba (DESKTOP-PABLO bajó para dejarle lugar a la Shiruvana local).",
   "nodos": [
     {
       "id": "shiruna",
