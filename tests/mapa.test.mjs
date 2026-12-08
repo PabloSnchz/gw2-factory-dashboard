@@ -22,7 +22,7 @@ test('datos: las dos partes existen y el mapa unido no tiene problemas de forma'
   assert.equal(suya.borrador, true, 'MAP-3: mi plano de su zona sigue siendo borrador (respaldo); lo firme lo escribe ella');
   const m = mapa();
   assert.deepEqual(M.validarMapa(m), []);
-  assert.ok(m.nodos.filter(n => n.tipo === 'agente').map(n => n.id).sort().join() === 'shiruna,shiruvana', 'las dos agentes');
+  assert.ok(m.nodos.filter(n => n.tipo === 'agente').map(n => n.id).sort().join() === 'shiruna,shiruvana,shiruvana-local', 'las dos agentes y la Shiruvana local de DESKTOP-PABLO (1.2.0)');
   assert.ok(m.nodos.some(n => n.id === 'pablo' && n.tipo === 'persona'), 'Pablo está');
   assert.ok(m.nodos.filter(n => n.borrador).every(n => n.duena === 'shiruna'), 'solo lo de Shiruna queda como borrador');
 });
